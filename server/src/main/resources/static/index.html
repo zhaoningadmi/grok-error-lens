@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Grok Error Lens</title>
+  <link rel="stylesheet" href="/styles.css">
+  <script type="module" src="/app.js"></script>
+</head>
+<body>
+  <aside>
+    <a class="brand" href="/">Grok Error Lens</a>
+    <button id="new" type="button">＋ 新会话</button>
+    <h2>会话历史</h2>
+    <nav id="history" aria-label="会话历史"></nav>
+  </aside>
+  <main>
+    <header><h1>报错分析</h1></header>
+    <section id="messages" aria-label="对话"></section>
+    <form id="analysis">
+      <label for="prompt">报错日志或代码</label>
+      <textarea id="prompt" maxlength="16000" rows="6" required placeholder="粘贴报错堆栈，或描述你想追问的问题"></textarea>
+      <div class="actions">
+        <small>提交内容会发送至 Grok。请先移除密钥和敏感信息。</small>
+        <button id="submit" type="submit">开始分析</button>
+      </div>
+      <p id="status" role="status"></p>
+    </form>
+  </main>
+</body>
+</html>

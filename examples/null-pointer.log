@@ -1,0 +1,4 @@
+Exception in thread "main" java.lang.NullPointerException: Cannot invoke "String.length()" because "name" is null
+    at Demo.printLength(Demo.java:8)
+    at Demo.main(Demo.java:4)
+
